@@ -55,9 +55,23 @@ The PCA results showed that:
 
 The extracted components revealed important patterns associated with monetary expansion, currency depreciation and inflationary pressure within the Nigerian economy.
 
-## 7. Project Structure
+## 7. Data Visualisations
 
-The repository is organised as follows:
+The following visualisations were generated during the analysis.
+
+### Correlation Heatmap
+![Correlation Heatmap](visualisations/correlation_heatmap.png)
+
+### Scree Plot
+![Scree Plot](visualisations/scree_plot.png)
+
+### PCA Biplot
+![PCA Biplot](visualisations/pca_biplot.png)
+
+### Explained Variance
+![Explained Variance](visualisations/explained_variance.png)
+
+## 8. Project Structure
 
 ```text
 01-nigerian-macroeconomic-analysis/
@@ -71,16 +85,22 @@ The repository is organised as follows:
 ├── report/
 │   └── Nigerian_Macroeconomic_PCA_Anonymous.pdf
 │
+├── visualisations/
+│   ├── correlation_heatmap.png
+│   ├── scree_plot.png
+│   ├── pca_biplot.png
+│   └── explained_variance.png
+│
 └── README.md
 ```
 
-## 8. Project Status
+## 9. Project Status
 
 **Status:** Completed
 
 This project was completed as an undergraduate research project in Statistics.
 
-## 9. Author
+## 10. Author
 
 Statistics Graduate  
 University of Ilorin
