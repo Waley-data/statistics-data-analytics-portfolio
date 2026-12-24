@@ -1,1 +1,1 @@
-	R scripts used for data cleaning and PCA analysis.
+Your R script containing data cleaning, PCA and visualisation code.
